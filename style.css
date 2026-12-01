@@ -57,12 +57,12 @@ header {
     gap: 24px;
 }
 
-.nav-link {
+.iconlink {
     font-family: 'Arizona', serif;
     font-size: 20px;
 }
 
-.nav-link:hover {
+.iconlink:hover {
     text-decoration: underline;
 }
 
