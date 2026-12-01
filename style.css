@@ -57,6 +57,14 @@ header {
     gap: 24px;
 }
 
+.camera {
+    width:41px;
+}
+
+.letter {
+    width: 55px;
+}
+
 .iconlink {
     font-family: 'Arizona', serif;
     font-size: 20px;
