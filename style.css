@@ -52,16 +52,19 @@ header {
     grid-column: 3 / span 1;
     justify-self: end;
     align-self: center;
+    display: flex;
+    align-items: center;
+    gap: 24px;
 }
 
-.camera {
-    width:41px;
+.nav-link {
+    font-family: 'Arizona', serif;
+    font-size: 20px;
 }
 
-.letter {
-    width: 55px;
+.nav-link:hover {
+    text-decoration: underline;
 }
-
 
 .pieces {
     display:grid;   
