@@ -62,7 +62,11 @@ header {
     width: 55px;
 }
 
-
+.shop-link {
+    font-size: 18px;
+    font-family: 'Arizona'
+    color: black;
+    text-decoration: none;
 
 .pieces {
     display:grid;   
