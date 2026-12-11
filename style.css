@@ -318,8 +318,10 @@ img {
   margin-top: 16px;
 }
 
-.home-grid .home-info p {
+.home-grid .home-info h2,
+.home-grid .home-info h3 {
   margin: 0;
+  font-size: 14px;
 }
 
 @media (max-width: 700px) {
