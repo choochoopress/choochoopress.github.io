@@ -4,6 +4,15 @@
     font-style:normal;
     src: url(assets/EduArizonaFlare-Regular.woff) format('woff');
   }
+/*background*/
+.hero img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  object-fit: cover;
+  object-position: top;
+  mix-blend-mode: multiply;
+}
 
 hr {
     display: block;
