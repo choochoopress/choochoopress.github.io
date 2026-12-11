@@ -297,10 +297,12 @@ img {
   }
 
 /*home grid images*/
+
 .home-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 40px 26px;
+  margin-top: 40px;
 }
 
 .home-grid img {
