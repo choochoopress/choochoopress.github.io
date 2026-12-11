@@ -371,6 +371,23 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* gray border for certain older images*/
+.home-grid img.contain-light {
+  object-fit: contain;
+  background: #e6e6e6;
+  padding: 1% 0;
+  box-sizing: border-box;
+}
+
+.home-grid img.contain-dark {
+  object-fit: contain;
+  background: #898989;
+  padding: 1% 0;
+  box-sizing: border-box;
+}
+
+
 /*mailing list */
 .mailing-list p {
   display: flex;
