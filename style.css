@@ -13,6 +13,22 @@
   object-position: top;
   mix-blend-mode: multiply;
 }
+/*type of book filter*/
+.filters {
+  display: flex;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.filters a {
+  font-family: 'Arizona', serif;
+  font-size: 20px;
+}
+
+.filters a.active {
+  text-decoration: underline;
+}
+
 
 hr {
     display: block;
