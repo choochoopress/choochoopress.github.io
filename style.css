@@ -296,6 +296,36 @@ img {
     }
   }
 
+/*home grid images*/
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px 26px;
+}
+
+.home-grid img {
+  width: 100%;
+  aspect-ratio: 7 / 5;
+  object-fit: cover;
+}
+
+.home-grid .home-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.home-grid .home-info p {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 .books .book-specs {
   grid-column: 2;
   padding-right: 40px;
