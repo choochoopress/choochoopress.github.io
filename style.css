@@ -202,6 +202,10 @@ a {
   border-radius: 50%;
 }
 
+.filters .purple { background-color: #EBC8F5; }
+.filters .green  { background-color: #CDFDBF; }
+.filters .yellow { background-color: #FEF9B6; }
+
 .video {
     height:100vh;
 }
