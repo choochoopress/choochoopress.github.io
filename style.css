@@ -190,6 +190,10 @@ a {
   text-decoration: underline;
 }
 
+.filters a:hover {
+  text-decoration: underline;
+}
+
 .video {
     height:100vh;
 }
