@@ -177,18 +177,13 @@ a {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 16px;
+  gap: 32px;
   margin-top: 60px;
 }
 
 .filters a {
   font-family: 'Arizona', serif;
   font-size: 20px;
-  border: 1px black solid;
-  border-radius: 5%;
-  text-align: center;
-  width: 150px;
-  padding: 6px 0;
 }
 
 .filters a.active {
