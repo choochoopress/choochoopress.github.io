@@ -204,10 +204,11 @@ a {
   height: 11px;
   border-radius: 50%;
 }
+.filters .black      { background-color: #000000; }
+.filters .cornflower { background-color: #74A8F0; }
+.filters .pink       { background-color: #DB3EC9; }
+.filters .sunflower  { background-color: #F5D566; }
 
-.filters .purple { background-color: #EBC8F5; }
-.filters .green  { background-color: #CDFDBF; }
-.filters .yellow { background-color: #FEF9B6; }
 
 .video {
     height:100vh;
