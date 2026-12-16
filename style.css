@@ -173,13 +173,16 @@ a {
     margin-bottom: 5%;
 }
 /*genre buttons, modeled after sold out*/
+
 .filters {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 32px;
+  align-items: center;
+  gap: 14px;
   margin-top: 60px;
 }
+
 
 .filters a {
   font-family: 'Arizona', serif;
@@ -209,10 +212,6 @@ a {
 .video {
     height:100vh;
 }
-
-
-
-
 
 
 ::selection {
