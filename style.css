@@ -232,17 +232,18 @@ p {
 
 
 .left:hover {
-  filter: drop-shadow(3px 10px 4px #F5D566);
+  filter: drop-shadow(3px 10px 4px rgba(245, 213, 102, 0.6));
 }
 .middle:hover {
-  filter: drop-shadow(3px 10px 4px #74A8F0);
+  filter: drop-shadow(3px 10px 4px rgba(116, 168, 240, 0.5));
 }
 .right:hover {
-  filter: drop-shadow(3px 10px 4px #000000);
+  filter: drop-shadow(3px 10px 4px rgba(0, 0, 0, 0.3));
 }
 .all:hover {
-  filter: drop-shadow(3px 10px 4px #DB3EC9);
+  filter: drop-shadow(3px 10px 4px rgba(219, 62, 201, 0.45));
 }
+
 #TayandEm {
     font-size: 30px;
 }
