@@ -230,16 +230,19 @@ p {
     margin-top:0;
 }
 
+
 .left:hover {
-    filter: drop-shadow(3px 10px 4px #EBC8F5);
+  filter: drop-shadow(3px 10px 4px #F5D566);
 }
 .middle:hover {
-    filter: drop-shadow(3px 10px 4px #CDFDBF);
+  filter: drop-shadow(3px 10px 4px #74A8F0);
 }
 .right:hover {
-    filter: drop-shadow(3px 10px 4px #FEF9B6);
+  filter: drop-shadow(3px 10px 4px #000000);
 }
-
+.all:hover {
+  filter: drop-shadow(3px 10px 4px #DB3EC9);
+}
 #TayandEm {
     font-size: 30px;
 }
