@@ -337,10 +337,13 @@ img {
         display:none;
     }
 
-    .footer {
-        display: grid;
-        text-align: center;
-        margin-top:10%;
+   .footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+        margin-top: 10%;
+        margin-bottom: 10%;
     }
 
     section{
