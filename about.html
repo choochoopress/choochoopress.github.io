@@ -28,6 +28,25 @@
         </div>
 
         <div id="description">
+            
+            <script>
+      document.querySelector('.mailing-list').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var form = this;
+        fetch(form.action, {
+          method: 'POST',
+          body: new URLSearchParams(new FormData(form)),
+          mode: 'no-cors'
+        })
+        .then(function () {
+          form.querySelector('p').innerHTML = '<span>Thank you for subscribing!</span>';
+        })
+        .catch(function () {
+          form.querySelector('p').innerHTML = '<span>Something went wrong. Please try again.</span>';
+        });
+      });
+        </script>
+            
             <p>Choo Choo Press is a non-profit publishing project dedicated to poetry, artists' books, and thoughtful nonfiction.</p>
              <p>We publish 3-4 books a year, mostly by queer and women artists. Just as we seek out singular perspectives that challenge familiar narratives, we question the book as a fixed object, resisting expectations of what a book (or author) "should be" in order to invite the wholly new. We dream of a practice that is founded in collaboration and possibility, that sees no true hierarchy in the publishing process.
              </p>
@@ -64,23 +83,6 @@
                       </p>
                     </form>
 
-                <script>
-      document.querySelector('.mailing-list').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var form = this;
-        fetch(form.action, {
-          method: 'POST',
-          body: new URLSearchParams(new FormData(form)),
-          mode: 'no-cors'
-        })
-        .then(function () {
-          form.querySelector('p').innerHTML = '<span>Thank you for subscribing!</span>';
-        })
-        .catch(function () {
-          form.querySelector('p').innerHTML = '<span>Something went wrong. Please try again.</span>';
-        });
-      });
-        </script>
         </div>
         
     </div>
