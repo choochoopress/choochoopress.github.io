@@ -390,6 +390,15 @@ img {
   }
 }
 
+/* even the trinkets fix*/
+.home-grid img.contain-small {
+  object-fit: contain;
+  background: #e6e6e6;
+  padding: 6% 0;
+  box-sizing: border-box;
+}
+
+/*book specs*/
 .books .book-specs {
   grid-column: 2;
   padding-right: 40px;
