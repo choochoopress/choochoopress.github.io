@@ -499,3 +499,56 @@ img {
 .mailing-list .hidden-field {
   display: none;
 }
+
+
+/* copyright: used on every page */
+.site-copyright {
+  font-family: 'Arizona', serif;
+  font-size: 16px;
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+
+
+/* about page: section headers on the left */
+.about-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 40px;
+}
+
+.about-label {
+  grid-column: 1;
+  font-size: 20px;
+  margin: 0;
+  padding-right: 24px;
+}
+
+.about-text {
+  grid-column: 2 / span 2;
+}
+
+.about-text p {
+  font-size: 30px;
+}
+
+.about-breakrule {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-top: 40px;
+}
+
+@media (max-width: 480px) {
+  .about-row {
+    grid-template-columns: 1fr;
+  }
+  .about-label,
+  .about-text {
+    grid-column: 1;
+  }
+  .about-label {
+    margin-bottom: 12px;
+  }
+}
