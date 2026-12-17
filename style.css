@@ -523,6 +523,7 @@ img {
   grid-column: 1;
   margin: 0;
   padding-right: 24px;
+  padding-left: 50px;
 }
 
 .about-text {
