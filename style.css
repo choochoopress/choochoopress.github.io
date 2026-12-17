@@ -521,7 +521,6 @@ img {
 
 .about-label {
   grid-column: 1;
-  font-size: 20px;
   margin: 0;
   padding-right: 24px;
 }
@@ -531,7 +530,7 @@ img {
 }
 
 .about-text p {
-  font-size: 30px;
+  font-size: 28px;
 }
 
 .about-breakrule {
