@@ -424,8 +424,11 @@ img {
 }
 
 @media (max-width: 480px) {
-  .books .book-images {
+    .books .book-images {
     grid-template-columns: 1fr;
+  }
+    .books .sku {
+    margin-top: 40px;
   }
 }
 
